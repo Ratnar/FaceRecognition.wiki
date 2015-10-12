@@ -652,7 +652,7 @@ Specification </b>are possible.  Refer
 to [IEEE830-1998] for further elaboration of these explanations, as well as other
 options for a <b>Software Requirements Specification</b> organization.]</p>
 
-<h2><a name="1.1               Purpose">1.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>Purpose</a></h2>
 
 <p class=InfoBlue>[Specify the purpose of this <b>Software Requirements
