@@ -449,37 +449,40 @@ Specification </p>
 
 <h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'></span> Introduction</a></h1>
 
-<p class=InfoBlue>[The introduction of the <b>Software Requirements
-Specification (SRS) </b>should provide an overview of the entire document. It
-should include the purpose, scope, definitions, acronyms, abbreviations,
-references, and overview of the <b>Software Requirements Specification</b>.]</p>
+<span style="font-weight: 400;">Our Vision is to create an application (SAPACA - Face Recognition) which is capable of identifying a person from a digital image or video by comparing the image or video with a facial database. It also will also be possible to train the face recognition process by extending the facial database.</span>
 
-<p class=InfoBlue>[Note: The <b>Software Requirements Specification </b>captures
-the complete software requirements for the system, or a portion of the
-system.&nbsp; Following is a typical <b>Software Requirements Specification</b>
-outline for a project <b>using use-case modeling</b>. This artifact consists of
-a package containing use cases of the use-case model and applicable
-Supplementary Specifications and other supporting information.  For a template of an <b>Software Requirements
-Specification</b> <b>not</b> using use-case modeling, which captures all
-requirements in a single document, with applicable sections inserted from the
-Supplementary Specifications (which would no longer be needed), see
-rup_srs.dot.]</p>
-
-<p class=InfoBlue>[Many different arrangements of a <b>Software Requirements
-Specification </b>are possible.  Refer
-to [IEEE830-1998] for further elaboration of these explanations, as well as other
-options for a <b>Software Requirements Specification</b> organization.]</p>
+<span style="font-weight: 400;">Face Recognition involves two stages:</span>
+<ol>
+	<li><span style="font-weight: 400;"><strong>Face Detection:</strong> An image or video is searched to find any face.</span></li>
+	<li><strong>Face Recognition:</strong> The detected faces are compared to a database of known faces and decide which person are shown on the image or video.</li>
+</ol>
+<span style="font-weight: 400;">The application will be accessible through a RESTful Web site which provides additional information to a person and therefore uses the Spring Web model-view-controller (MVC) framework. For example it can directly generate XML, JSON and many other types of content and allows the use of validation support with simple Spring annotations. Additional information are:</span>
+<ul>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">(If face is recognized successfully) Name, age, nationality </span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">When was the first time the person got recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">How many times has the person been recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">Show all images of the person</span></li>
+</ul>
 
 <h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
 
-<p class=InfoBlue>[Specify the purpose of this <b>Software Requirements
-Specification</b>. The <b>Software Requirements Specification</b> should fully
-describe the external behavior of the application or subsystem identified. It
-also describes nonfunctional requirements, design constraints and other factors
-necessary to provide a complete and comprehensive description of the
-requirements for the software.]</p>
+The technologies which will be used are:
+<ul>
+	<li style="font-weight:400;"><span style="font-weight:400;">Java</span></li>
+	<li style="font-weight:400;"><span style="font-weight:400;">OpenCV (JavaCV)</span></li>
+	<li style="font-weight:400;"><span style="font-weight:400;">MySQL</span></li>
+	<li style="font-weight:400;"><span style="font-weight:400;">Spring Boot, MVC and Data</span></li>
+	<li style="font-weight:400;"><span style="font-weight:400;">Build Tool: Gradle</span></li>
+	<li style="font-weight:400;"><span style="font-weight:400;">(Thymeleaf)</span></li>
+</ul>
+
+<a href="https://sapacablog.files.wordpress.com/2015/09/screenshot.png"><img class="alignnone wp-image-44" src="https://sapacablog.files.wordpress.com/2015/09/screenshot.png?w=300" alt="screenshot" width="376" height="258" /></a>
+
+In this overview you can see our planned structure. We will build a main Java + Spring Boot and OpenCV  control unit which has access over Spring Data to a MySQL database and via Spring MVC to a webinterface.
 
 <h2><a name="1.2 Scope">1.2<span style='font:7.0pt "Times New Roman"'></span> Scope</a></h2>
+
+<p></p>
 
 <p class=InfoBlue>[A brief description of the software application that the <b>Software
 Requirements Specification</b> applies to; the feature or other subsystem
@@ -496,13 +499,11 @@ reference to the project Glossary.]</p>
 
 <h2><a name="1.4 References">1.4<span style='font:7.0pt "Times New Roman"'></span> References</a></h2>
 
-<p class=InfoBlue>[This subsection should provide a complete list of all
-documents referenced elsewhere in the <b>Software Requirements Specification</b>.  Each document should be identified by title,
-report number (if applicable), date, and publishing organization.  Specify the sources from which the
-references can be obtained. This information may be provided by reference to an
-appendix or to another document.]</p>
+<p>Here we place all our google docs. For example our to do list</p>
 
 <h2><a name="1.5 Overview">1.5<span style='font:7.0pt "Times New Roman"'></span> Overview</a></h2>
+
+<p>Rest of the Software Specification, add here &lt;--</p>
 
 <p class=InfoBlue>[This subsection should describe what the rest of the <b>Software
 Requirements Specification</b> contains and explain how the document is
@@ -530,10 +531,14 @@ Survey Report</b>, which may be used as an enclosure at this point.]</p>
 
 <h2><a name="2.2 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
 
-<p class=InfoBlue>[This section describes any key technical feasibility,
-subsystem or component availability, or other project related assumptions on
-which the viability of the software described by this <b>Software Requirements
-Specification</b> may be based.]</p>
+<ul>
+	<li style="font-weight:400;"><span style="font-weight:400;">OpenCV (JavaCV)</span></li>
+        <p>Some more details and information</p>
+	<li style="font-weight:400;"><span style="font-weight:400;">Spring Boot, MVC and Data</span></li>
+        <p>Some more details and information</p>
+	<li style="font-weight:400;"><span style="font-weight:400;">Build Tool: Gradle</span></li>
+        <p>Some more details and information</p>
+</ul>
 
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
@@ -590,5 +595,3 @@ requirements.]</p>
 </body>
 
 </html>
-
-`
