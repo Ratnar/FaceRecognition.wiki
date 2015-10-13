@@ -1,11 +1,10 @@
 Welcome to the FaceRecognition wiki!
-`<html>
+<html>
 
 <head>
 <meta name=Generator content="Microsoft FrontPage 4.0">
 <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
 <meta name=Originator content="Microsoft Word 9">
-<title>Software Requirements Specification</title>
 <style>
 <!--
  
@@ -427,202 +426,22 @@ ul
 </style>
 </head>
 
-<body lang=EN-US link=blue vlink=purple>
-<P style="MARGIN: -14px 0px +2px"><FONT face=Arial size=1>
-<img border=0 src="../../../applet/images/artfc_w.gif"> <a href="../../../process/artifact/ovu_arts.htm">Artifacts</a> &gt;
-<img border=0 src="../../../applet/images/artfc_y.gif"> <a href="../../../process/artifact/ars_req.htm">Requirements Artifact Set</a> &gt;
-<img border=0 src="../../../applet/images/additional.gif"> <a href="../../../process/artifact/arp_req_add.htm">{More Requirements Artifacts}</a> &gt;
-<img border=0 src="../../../applet/images/ar_srs.gif"> <a href="../../../process/artifact/ar_srs.htm">Software Requirements Specification</a> &gt;
-<img border=0 src="../../../applet/images/ie.gif">  SRS w/ Use-Cases
-</FONT></P>
-<!---
-<rpw name="PresentationName"> SRS w/ Use-Cases</rpw>
---->
-<div class=Section1>
-
-<p class=MsoTitle align=right style='text-align:right'>&lt;Project Name&gt;</p>
-
-<p class=MsoTitle align=right style='text-align:right'>Software Requirements Specification</p>
-
-<p class=MsoTitle align=right style='text-align:right'>For &lt;Subsystem or
-Feature&gt;</p>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoTitle align=right style='text-align:right'><span style='font-size:
-14.0pt;'>Version &lt;1.0&gt;</span></p>
-
-<p class=MsoTitle><span style='font-size:14.0pt;'>&nbsp;</span></p>
-
-<p class=MsoNormal align=right style='text-align:right'>&nbsp;</p>
-
-<p class=InfoBlue>[Note: The following template is provided for use with the
-Rational Unified Process. Text enclosed
-in square brackets and displayed in blue italics (style=InfoBlue) is included
-to provide guidance to the author and should be deleted before publishing the
-document. A paragraph entered following this style will automatically be set to
-normal (style=Body Text).]</p>
-
-</div>
-
-<i><span style='font-size:10.0pt;font-family:
-"Times New Roman";color:blue;'><br clear=all style='page-break-before:always;'>
-</span></i>
-
-<div class=Section2>
-
-<p class=MsoTitle>Revision History</p>
-
-<table border=1 cellspacing=0 cellpadding=0 style='border-collapse:collapse;
- border:none;'>
- <tr>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext align=center style='text-align:center'><b>Date</b></p>
-  </td>
-  <td width=77 valign=top style='width:.8in;border:solid windowtext .75pt;
-  border-left:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext align=center style='text-align:center'><b>Version</b></p>
-  </td>
-  <td width=250 valign=top style='width:2.6in;border:solid windowtext .75pt;
-  border-left:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext align=center style='text-align:center'><b>Description</b></p>
-  </td>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  border-left:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext align=center style='text-align:center'><b>Author</b></p>
-  </td>
- </tr>
- <tr>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&lt;dd/mmm/yy&gt;</p>
-  </td>
-  <td width=77 valign=top style='width:.8in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&lt;x.x&gt;</p>
-  </td>
-  <td width=250 valign=top style='width:2.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&lt;details&gt;</p>
-  </td>
-  <td width=154 valign=top style='width:1.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&lt;name&gt;</p>
-  </td>
- </tr>
- <tr>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=77 valign=top style='width:.8in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=250 valign=top style='width:2.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=154 valign=top style='width:1.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
- </tr>
- <tr>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=77 valign=top style='width:.8in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=250 valign=top style='width:2.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=154 valign=top style='width:1.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
- </tr>
- <tr>
-  <td width=154 valign=top style='width:1.6in;border:solid windowtext .75pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=77 valign=top style='width:.8in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=250 valign=top style='width:2.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
-  <td width=154 valign=top style='width:1.6in;border-top:none;border-left:none;
-  border-bottom:solid windowtext .75pt;border-right:solid windowtext .75pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=Tabletext>&nbsp;</p>
-  </td>
- </tr>
-</table>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<b><span style='font-size:18.0pt;font-family:Arial;'><br clear=all style='page-break-before:always'>
-</span></b>
-
 <p class=MsoTitle>Table of Contents</p>
 
-<p class=MsoToc1><a href="#1.                  Introduction"">1.         
-Introduction</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#1.1               Purpose"">1.1      Purpose</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#1.2               Scope"">1.2      Scope</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#1.3               Definitions, Acronyms and Abbreviations"">1.3      Definitions, Acronyms and
-Abbreviations</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#1.4               References"">1.4     
-References</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#1.5               Overview"">1.5      Overview</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc1><a href="#2.                  Overall Description"">2.          Overall
-Description</a>&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#2.1               Use-Case Model Survey"">2.1      Use-Case Model
-Survey</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#2.2               Assumptions and Dependencies"">2.2      Assumptions and
-Dependencies</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc1><a href="#3.                  Specific Requirements"">3.          Specific
-Requirements</a></p>
-
-<p class=MsoToc2><a href="#3.1               Use-Case Reports"">3.1      Use-Case
-Reports</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc2><a href="#3.2               Supplementary Requirements"">3.2      Supplementary
-Requirements</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-<p class=MsoToc1><a href="#4.                  Supporting Information"">4.          Supporting
-Information</a>&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p class=MsoToc1><a href="#1introduction"">1. Introduction</a></p>
+<p class=MsoToc2><a href="#11purpose"">1.1 Purpose</a></p>
+<p class=MsoToc2><a href="#12scope"">1.2 Scope</a></p>
+<p class=MsoToc2><a href="#13definitions-acronyms-and-abbreviations"">1.3 Definitions, Acronyms and
+Abbreviations</a></p>
+<p class=MsoToc2><a href="#14references"">1.4 References</a></p>
+<p class=MsoToc2><a href="#15overview"">1.5 Overview</a></p>
+<p class=MsoToc1><a href="#2overall-description"">2. Overall Description</a></p>
+<p class=MsoToc2><a href="#21use-case-model-survey"">2.1 Use-Case Model Survey</a></p>
+<p class=MsoToc2><a href="#22assumptions-and-dependencies"">2.2 Assumptions and Dependencies</a></p>
+<p class=MsoToc1><a href="#3specific-requirements"">3. Specific Requirements</a></p>
+<p class=MsoToc2><a href="#31use-case-reports"">3.1 Use-Case Reports</a></p>
+<p class=MsoToc2><a href="#32supplementary-requirements"">3.2 Supplementary Requirements</a></p>
+<p class=MsoToc1><a href="#4supporting-information"">4. Supporting Information</a></p>
 
 <p class=MsoTitle><br
 clear=all style='page-break-before:always'>Software Requirements
