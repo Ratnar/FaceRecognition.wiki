@@ -9,7 +9,7 @@ Welcome to the FaceRecognition wiki!
 <!--
  
 p.MsoNormal, li.MsoNormal, div.MsoNormal
-	{
+  {
 	margin:0in;
 	margin-bottom:.0001pt;
 	line-height:12.0pt;
@@ -449,22 +449,11 @@ Specification </p>
 
 <h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'></span> Introduction</a></h1>
 
-<span style="font-weight: 400;">Our Vision is to create an application (SAPACA - Face Recognition) which is capable of identifying a person from a digital image or video by comparing the image or video with a facial database. It also will also be possible to train the face recognition process by extending the facial database.</span>
-
-<span style="font-weight: 400;">Face Recognition involves two stages:</span>
-<ol>
-	<li><span style="font-weight: 400;"><strong>Face Detection:</strong> An image or video is searched to find any face.</span></li>
-	<li><strong>Face Recognition:</strong> The detected faces are compared to a database of known faces and decide which person are shown on the image or video.</li>
-</ol>
-<span style="font-weight: 400;">The application will be accessible through a RESTful Web site which provides additional information to a person and therefore uses the Spring Web model-view-controller (MVC) framework. For example it can directly generate XML, JSON and many other types of content and allows the use of validation support with simple Spring annotations. Additional information are:</span>
-<ul>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">(If face is recognized successfully) Name, age, nationality </span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">When was the first time the person got recognized?</span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">How many times has the person been recognized?</span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">Show all images of the person</span></li>
-</ul>
-
 <h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
+This document is a specification of the requirements of the sapaca - FaceRecognition application. The document 
+contains the functions and content of the application.
+
+Zum Purpose gehoeren m.M.n. keine Technologien...
 
 The technologies which will be used are:
 <ul>
@@ -483,19 +472,25 @@ In this overview you can see our planned structure. We will build a main Java + 
 <h2><a name="1.2 Scope">1.2<span style='font:7.0pt "Times New Roman"'></span> Scope</a></h2>
 
 <p></p>
+<span style="font-weight: 400;">Our Vision is to create an application (SAPACA - Face Recognition) which is capable of identifying a person from a digital image or video by comparing the image or video with a facial database. It also will also be possible to train the face recognition process by extending the facial database.</span>
 
-<p class=InfoBlue>[A brief description of the software application that the <b>Software
-Requirements Specification</b> applies to; the feature or other subsystem
-grouping; what Use-case model(s) it is associated with; and anything else that
-is affected or influenced by this document.]</p>
+<span style="font-weight: 400;">Face Recognition involves two stages:</span>
+<ol>
+  <li><span style="font-weight: 400;"><strong>Face Detection:</strong> An image or video is searched to find any face.</span></li>
+	<li><strong>Face Recognition:</strong> The detected faces are compared to a database of known faces and decide which person are shown on the image or video.</li>
+</ol>
+<span style="font-weight: 400;">The application will be accessible through a RESTful Web site which provides additional information to a person and therefore uses the Spring Web model-view-controller (MVC) framework. For example it can directly generate XML, JSON and many other types of content and allows the use of validation support with simple Spring annotations. Additional information are:</span>
+<ul>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">(If face is recognized successfully) Name, age, nationality </span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">When was the first time the person got recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">How many times has the person been recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">Show all images of the person</span></li>
+</ul>
 
 <h2><a name="1.3 Definitions, Acronyms and Abbreviations">1.3<span style='font:7.0pt "Times New Roman"'>
 </span> Definitions, Acronyms and Abbreviations</a></h2>
 
-<p class=InfoBlue>[This subsection should provide the definitions of all terms,
-acronyms, and abbreviations required to properly interpret the <b>Software
-Requirements Specification</b>.&nbsp; This information may be provided by
-reference to the project Glossary.]</p>
+<p class=InfoBlue>Haben wir irgendwelche Abkuerzungen?</p>
 
 <h2><a name="1.4 References">1.4<span style='font:7.0pt "Times New Roman"'></span> References</a></h2>
 
@@ -542,14 +537,10 @@ Survey Report</b>, which may be used as an enclosure at this point.]</p>
 
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
-<p class=InfoBlue>[This section of the <b>Software Requirements Specification</b>
-should contain all the software requirements to a level of detail sufficient to
-enable designers to design a system to satisfy those requirements and testers
-to test that the system satisfies those requirements. &nbsp; When using
-use-case modeling, these requirements are captured in the use cases and the
-applicable supplementary specifications. 
-If use-case modeling is not used, the outline for supplementary specifications
-may be inserted directly into this section.]</p>
+<p>The functions of the app will be accessible through a website. To use the functions it is required to use a computer with an internet browser (recomened: Mozilla Firefox,
+  Google Chrome) and a stable internet connection. The application cannot be used without an internet connection.
+  
+</p>
 
 <h2><a name="3.1 Use-Case Reports">3.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Reports</a></h2>
 
@@ -572,7 +563,7 @@ used as an enclosure at this point. Make sure that each requirement is clearly
 labeled.]</p>
 
 <h1><a name="4. Supporting Information">4.<span style='font:7.0pt "Times New Roman"'></span> Supporting Information</a></h1>
-
+<p>HIER NOCH EINE INHALTSANGABE</p>
 <p class=InfoBlue>[The supporting information makes the <b>Software
 Requirements Specification</b> easier to use. 
 It includes:</p>
