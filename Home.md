@@ -505,7 +505,9 @@ Requirements Specification</b> contains and explain how the document is
 organized.]</p>
 
 <h1><a name="2. Overall Description">2.<span style='font:7.0pt "Times New Roman"'></span> Overall Description</a></h1>
-
+<p>The functions of the application are accessible through a website. Three main functions of the application are:
+Detect Faces from a image or video source, save the image of the detected faces in/to/bla database, label images?
+</p>
 <p class=InfoBlue>[This section of the <b>Software Requirements Specification</b>
 should describe the general factors that affect the product and its
 requirements.  This section does not
