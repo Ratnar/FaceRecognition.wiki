@@ -490,7 +490,7 @@ In this overview you can see our planned structure. We will build a main Java + 
 <h2><a name="1.3 Definitions, Acronyms and Abbreviations">1.3<span style='font:7.0pt "Times New Roman"'>
 </span> Definitions, Acronyms and Abbreviations</a></h2>
 
-<p class=InfoBlue>Haben wir irgendwelche Abkuerzungen?</p>
+<p>TBD - To be determined</p>
 
 <h2><a name="1.4 References">1.4<span style='font:7.0pt "Times New Roman"'></span> References</a></h2>
 
@@ -498,33 +498,18 @@ In this overview you can see our planned structure. We will build a main Java + 
 
 <h2><a name="1.5 Overview">1.5<span style='font:7.0pt "Times New Roman"'></span> Overview</a></h2>
 
-<p>Rest of the Software Specification, add here &lt;--</p>
+<p>The following document contains an overview of the Use Cases, the description of a Use Case and
+  Eigenschaften of the application such as functionality, operability, reliability and performance.
+</p>
 
-<p class=InfoBlue>[This subsection should describe what the rest of the <b>Software
-Requirements Specification</b> contains and explain how the document is
-organized.]</p>
+
 
 <h1><a name="2. Overall Description">2.<span style='font:7.0pt "Times New Roman"'></span> Overall Description</a></h1>
 <p>The functions of the application are accessible through a website. Three main functions of the application are:
 Detect Faces from a image or video source, save the image of the detected faces in/to/bla database, label images?
 </p>
-<p class=InfoBlue>[This section of the <b>Software Requirements Specification</b>
-should describe the general factors that affect the product and its
-requirements.  This section does not
-state specific requirements.  Instead,
-it provides a background for those requirements, which are defined in detail in
-<b>Section 3</b>, and makes them easier to understand. Include such items as
-product perspective, product functions, user characteristics, constraints,
-assumptions and dependencies, and requirements subsets.]</p>
 
 <h2><a name="2.1 Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Model Survey</a></h2>
-
-<p class=InfoBlue> [If using use-case
-modeling, this section contains an overview of the use-case model or the subset
-of the use-case model that is applicable for this subsystem or feature.&nbsp;
-This includes a list of names and brief descriptions of all use cases and
-actors, along with applicable diagrams and relationships.&nbsp; Refer to the <b>Use-Case-Model
-Survey Report</b>, which may be used as an enclosure at this point.]</p>
 
 <h2><a name="2.2 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
 
