@@ -428,27 +428,26 @@ ul
 
 <p class=MsoTitle>Table of Contents</p>
 
-<p class=MsoToc1><a href="#1introduction"">1. Introduction</a></p>
-<p class=MsoToc2><a href="#11purpose"">1.1 Purpose</a></p>
-<p class=MsoToc2><a href="#12scope"">1.2 Scope</a></p>
-<p class=MsoToc2><a href="#13definitions-acronyms-and-abbreviations"">1.3 Definitions, Acronyms and
+<p class=MsoToc1><a href="#1-introduction"">1. Introduction</a></p>
+<p class=MsoToc2><a href="#11-purpose"">1.1 Purpose</a></p>
+<p class=MsoToc2><a href="#12-scope"">1.2 Scope</a></p>
+<p class=MsoToc2><a href="#13-definitions-acronyms-and-abbreviations"">1.3 Definitions, Acronyms and
 Abbreviations</a></p>
-<p class=MsoToc2><a href="#14references"">1.4 References</a></p>
-<p class=MsoToc2><a href="#15overview"">1.5 Overview</a></p>
-<p class=MsoToc1><a href="#2overall-description"">2. Overall Description</a></p>
-<p class=MsoToc2><a href="#21use-case-model-survey"">2.1 Use-Case Model Survey</a></p>
-<p class=MsoToc2><a href="#22assumptions-and-dependencies"">2.2 Assumptions and Dependencies</a></p>
-<p class=MsoToc1><a href="#3specific-requirements"">3. Specific Requirements</a></p>
-<p class=MsoToc2><a href="#31use-case-reports"">3.1 Use-Case Reports</a></p>
-<p class=MsoToc2><a href="#32supplementary-requirements"">3.2 Supplementary Requirements</a></p>
-<p class=MsoToc1><a href="#4supporting-information"">4. Supporting Information</a></p>
+<p class=MsoToc2><a href="#14-references"">1.4 References</a></p>
+<p class=MsoToc2><a href="#15-overview"">1.5 Overview</a></p>
+<p class=MsoToc1><a href="#2-overall-description"">2. Overall Description</a></p>
+<p class=MsoToc2><a href="#21-use-case-model-survey"">2.1 Use-Case Model Survey</a></p>
+<p class=MsoToc2><a href="#22-assumptions-and-dependencies"">2.2 Assumptions and Dependencies</a></p>
+<p class=MsoToc1><a href="#3-specific-requirements"">3. Specific Requirements</a></p>
+<p class=MsoToc2><a href="#31-use-case-reports"">3.1 Use-Case Reports</a></p>
+<p class=MsoToc2><a href="#32-supplementary-requirements"">3.2 Supplementary Requirements</a></p>
+<p class=MsoToc1><a href="#4-supporting-information"">4. Supporting Information</a></p>
 
 <p class=MsoTitle><br
 clear=all style='page-break-before:always'>Software Requirements
 Specification </p>
 
-<h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Introduction</a></h1>
+<h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'></span> Introduction</a></h1>
 
 <p class=InfoBlue>[The introduction of the <b>Software Requirements
 Specification (SRS) </b>should provide an overview of the entire document. It
@@ -471,8 +470,7 @@ Specification </b>are possible.  Refer
 to [IEEE830-1998] for further elaboration of these explanations, as well as other
 options for a <b>Software Requirements Specification</b> organization.]</p>
 
-<h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Purpose</a></h2>
+<h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
 
 <p class=InfoBlue>[Specify the purpose of this <b>Software Requirements
 Specification</b>. The <b>Software Requirements Specification</b> should fully
@@ -481,24 +479,22 @@ also describes nonfunctional requirements, design constraints and other factors
 necessary to provide a complete and comprehensive description of the
 requirements for the software.]</p>
 
-<h2><a name="1.2               Scope">1.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Scope</a></h2>
+<h2><a name="1.2 Scope">1.2<span style='font:7.0pt "Times New Roman"'></span> Scope</a></h2>
 
 <p class=InfoBlue>[A brief description of the software application that the <b>Software
 Requirements Specification</b> applies to; the feature or other subsystem
 grouping; what Use-case model(s) it is associated with; and anything else that
 is affected or influenced by this document.]</p>
 
-<h2><a name="1.3               Definitions, Acronyms and Abbreviations">1.3<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Definitions, Acronyms and Abbreviations</a></h2>
+<h2><a name="1.3 Definitions, Acronyms and Abbreviations">1.3<span style='font:7.0pt "Times New Roman"'>
+</span> Definitions, Acronyms and Abbreviations</a></h2>
 
 <p class=InfoBlue>[This subsection should provide the definitions of all terms,
 acronyms, and abbreviations required to properly interpret the <b>Software
 Requirements Specification</b>.&nbsp; This information may be provided by
 reference to the project Glossary.]</p>
 
-<h2><a name="1.4               References">1.4<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>References</a></h2>
+<h2><a name="1.4 References">1.4<span style='font:7.0pt "Times New Roman"'></span> References</a></h2>
 
 <p class=InfoBlue>[This subsection should provide a complete list of all
 documents referenced elsewhere in the <b>Software Requirements Specification</b>.  Each document should be identified by title,
@@ -506,15 +502,13 @@ report number (if applicable), date, and publishing organization.  Specify the 
 references can be obtained. This information may be provided by reference to an
 appendix or to another document.]</p>
 
-<h2><a name="1.5               Overview">1.5<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Overview</a></h2>
+<h2><a name="1.5 Overview">1.5<span style='font:7.0pt "Times New Roman"'></span> Overview</a></h2>
 
 <p class=InfoBlue>[This subsection should describe what the rest of the <b>Software
 Requirements Specification</b> contains and explain how the document is
 organized.]</p>
 
-<h1><a name="2.                  Overall Description">2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Overall Description</a></h1>
+<h1><a name="2. Overall Description">2.<span style='font:7.0pt "Times New Roman"'></span> Overall Description</a></h1>
 
 <p class=InfoBlue>[This section of the <b>Software Requirements Specification</b>
 should describe the general factors that affect the product and its
@@ -525,8 +519,7 @@ it provides a background for those requirements, which are defined in detail in
 product perspective, product functions, user characteristics, constraints,
 assumptions and dependencies, and requirements subsets.]</p>
 
-<h2><a name="2.1               Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Use-Case Model Survey</a></h2>
+<h2><a name="2.1 Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Model Survey</a></h2>
 
 <p class=InfoBlue> [If using use-case
 modeling, this section contains an overview of the use-case model or the subset
@@ -535,16 +528,14 @@ This includes a list of names and brief descriptions of all use cases and
 actors, along with applicable diagrams and relationships.&nbsp; Refer to the <b>Use-Case-Model
 Survey Report</b>, which may be used as an enclosure at this point.]</p>
 
-<h2><a name="2.2               Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Assumptions and Dependencies</a></h2>
+<h2><a name="2.2 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
 
 <p class=InfoBlue>[This section describes any key technical feasibility,
 subsystem or component availability, or other project related assumptions on
 which the viability of the software described by this <b>Software Requirements
 Specification</b> may be based.]</p>
 
-<h1><a name="3.                  Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Specific Requirements</a> </h1>
+<h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
 <p class=InfoBlue>[This section of the <b>Software Requirements Specification</b>
 should contain all the software requirements to a level of detail sufficient to
@@ -555,8 +546,7 @@ applicable supplementary specifications. 
 If use-case modeling is not used, the outline for supplementary specifications
 may be inserted directly into this section.]</p>
 
-<h2><a name="3.1               Use-Case Reports">3.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Use-Case Reports</a></h2>
+<h2><a name="3.1 Use-Case Reports">3.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Reports</a></h2>
 
 <p class=InfoBlue>[In use-case modeling, the use cases often define the
 majority of the functional requirements of the system, along with some
@@ -565,8 +555,7 @@ use case in the above use-case model, or subset thereof, refer to, or enclose,
 the use-case report in this section. 
 Make sure that each requirement is clearly labeledasdasdasdsad.]</p>
 
-<h2><a name="3.2               Supplementary Requirements">3.2<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Supplementary Requirements</a> </h2>
+<h2><a name="3.2 Supplementary Requirements">3.2<span style='font:7.0pt "Times New Roman"'></span> Supplementary Requirements</a> </h2>
 
 <p class=InfoBlue>[Supplementary Specifications capture requirements that are
 not included in the use cases.  The
@@ -577,8 +566,7 @@ document or referred to as separate Supplementary Specifications, which may be
 used as an enclosure at this point. Make sure that each requirement is clearly
 labeled.]</p>
 
-<h1><a name="4.                  Supporting Information">4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span>Supporting Information</a></h1>
+<h1><a name="4. Supporting Information">4.<span style='font:7.0pt "Times New Roman"'></span> Supporting Information</a></h1>
 
 <p class=InfoBlue>[The supporting information makes the <b>Software
 Requirements Specification</b> easier to use. 
