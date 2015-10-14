@@ -450,7 +450,7 @@ Specification </p>
 <h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'></span> Introduction</a></h1>
 
 <h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
-This document is a specification of the requirements of the sapaca - FaceRecognition application. The document 
+This document is a specification of the requirements of the SAPACA - FaceRecognition application. The document 
 contains the functions and content of the application.
 
 Zum Purpose gehoeren m.M.n. keine Technologien...
