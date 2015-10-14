@@ -2,7 +2,6 @@ Welcome to the FaceRecognition wiki!
 <html>
 
 <head>
-<meta name=Generator content="Microsoft FrontPage 4.0">
 <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
 <meta name=Originator content="Microsoft Word 9">
 <style>
