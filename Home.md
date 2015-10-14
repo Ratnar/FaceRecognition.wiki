@@ -494,7 +494,7 @@ In this overview you can see our planned structure. We will build a main Java + 
 
 <h2><a name="1.4 References">1.4<span style='font:7.0pt "Times New Roman"'></span> References</a></h2>
 
-<p>Here we place all our google docs. For example our to do list</p>
+<!-- <p>Here we place all our google docs. For example our to do list</p> -->
 
 <h2><a name="1.5 Overview">1.5<span style='font:7.0pt "Times New Roman"'></span> Overview</a></h2>
 
