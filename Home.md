@@ -524,7 +524,7 @@ Detect Faces from a image or video source, save the image of the detected faces 
 
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
-<p>The functions of the app will be accessible through a website. To use the functions it is required to use a computer with an internet browser (recomened: Mozilla Firefox,
+<p>The functions of the app will be accessible through a website. To use the functions it is required to use a computer with an internet browser (recommended: Mozilla Firefox,
   Google Chrome) and a stable internet connection. The application cannot be used without an internet connection.
   
 </p>
