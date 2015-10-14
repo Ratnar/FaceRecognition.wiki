@@ -449,12 +449,9 @@ Specification </p>
 <h1><a name="1. Introduction">1.<span style='font:7.0pt "Times New Roman"'></span> Introduction</a></h1>
 
 <h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
+
 This document is a specification of the requirements of the SAPACA - FaceRecognition application. The document 
 contains the functions and content of the application.
-
-<a href="https://sapacablog.files.wordpress.com/2015/09/screenshot.png"><img class="alignnone wp-image-44" src="https://sapacablog.files.wordpress.com/2015/09/screenshot.png?w=300" alt="screenshot" width="376" height="258" /></a>
-
-In this overview you can see our planned structure. We will build a main Java + Spring Boot and OpenCV  control unit which has access over Spring Data to a MySQL database and via Spring MVC to a webinterface.
 
 <h2><a name="1.2 Scope">1.2<span style='font:7.0pt "Times New Roman"'></span> Scope</a></h2>
 
