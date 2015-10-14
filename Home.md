@@ -511,6 +511,8 @@ Detect Faces from a image or video source, save the image of the detected faces 
 
 <h2><a name="2.1 Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Model Survey</a></h2>
 
+![software specifications from sapaca](https://sapacablog.files.wordpress.com/2015/10/software-specifications-sapaca.jpg)
+
 <h2><a name="2.2 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
 
 <ul>
