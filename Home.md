@@ -452,18 +452,6 @@ Specification </p>
 This document is a specification of the requirements of the SAPACA - FaceRecognition application. The document 
 contains the functions and content of the application.
 
-Zum Purpose gehoeren m.M.n. keine Technologien...
-
-The technologies which will be used are:
-<ul>
-	<li style="font-weight:400;"><span style="font-weight:400;">Java</span></li>
-	<li style="font-weight:400;"><span style="font-weight:400;">OpenCV (JavaCV)</span></li>
-	<li style="font-weight:400;"><span style="font-weight:400;">MySQL</span></li>
-	<li style="font-weight:400;"><span style="font-weight:400;">Spring Boot, MVC and Data</span></li>
-	<li style="font-weight:400;"><span style="font-weight:400;">Build Tool: Gradle</span></li>
-	<li style="font-weight:400;"><span style="font-weight:400;">(Thymeleaf)</span></li>
-</ul>
-
 <a href="https://sapacablog.files.wordpress.com/2015/09/screenshot.png"><img class="alignnone wp-image-44" src="https://sapacablog.files.wordpress.com/2015/09/screenshot.png?w=300" alt="screenshot" width="376" height="258" /></a>
 
 In this overview you can see our planned structure. We will build a main Java + Spring Boot and OpenCV  control unit which has access over Spring Data to a MySQL database and via Spring MVC to a webinterface.
@@ -526,48 +514,63 @@ Detect Faces from a image or video source, save the image of the detected faces 
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
 <p>The functions of the app will be accessible through a website. To use the functions it is required to use a computer with an internet browser (recommended: Mozilla Firefox,
-  Google Chrome) and a stable internet connection. The application cannot be used without an internet connection.
-  
+  Google Chrome) and a stable internet connection.
 </p>
+<ul>
+    <li>User-Accounts
+        <ul>
+            <li>Login</li>
+            <li>Logout</li>
+        </ul>
+    </li>
+    <li>Webinterface
+        <ul>
+            <li>Image/video upload</li>
+            <li>Additional information</li>
+            <li>Label image/video</li>
+            <li>Save image/video in database</li>
+        </ul>
+    </li>
+    <li>Face Detection
+        <ul>
+            <li>Detect faces in given image/video</li>
+            <li>Print box around detected faces</li>
+            <li>Show number of detected faces</li>
+        </ul>
+    </li>
+    <li>Face Recognition
+        <ul>
+            <li>Graphic manipulation of the decteded face</li>
+            <li>Compare with facial database</li>
+            <li>Show results</li>
+            <li>Verify results by user</li>
+        </ul>
+    </li>
+    <li>Goolge Search binding
+        <ul>
+            <li>Search detected face via Google</li>
+            <li>Print box around detected faces</li>
+        </ul>
+    </li>
+</ul>
 
 <h2><a name="3.1 Use-Case Reports">3.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Reports</a></h2>
 
-<p class=InfoBlue>[In use-case modeling, the use cases often define the
-majority of the functional requirements of the system, along with some
-non-functional requirements.  For each
-use case in the above use-case model, or subset thereof, refer to, or enclose,
-the use-case report in this section. 
-Make sure that each requirement is clearly labeledasdasdasdsad.]</p>
+<p>tbd</p>
 
-<h2><a name="3.2 Supplementary Requirements">3.2<span style='font:7.0pt "Times New Roman"'></span> Supplementary Requirements</a> </h2>
+<h2><a name="3.2 Supplementary Requirements">3.2<span style='font:7.0pt "Times New Roman"'></span> Supplementary Requirements</a></h2>
 
-<p class=InfoBlue>[Supplementary Specifications capture requirements that are
-not included in the use cases.  The
-specific requirements from the Supplementary Specifications, which are
-applicable to this subsystem or feature, should be included here and refined to
-the necessary level of detail to describe this subsystem or feature.  These may be captured directly in this
-document or referred to as separate Supplementary Specifications, which may be
-used as an enclosure at this point. Make sure that each requirement is clearly
-labeled.]</p>
+<p>Our supplementary requirements are:</p>
+<ul>
+    <li>Stable internet connection</li>
+    <p></p>
+    <li>Modern browser (recommended i.e. Mozilla Firefox, Internet Explorer)</li>
+    <p></p>
+</ul>
 
 <h1><a name="4. Supporting Information">4.<span style='font:7.0pt "Times New Roman"'></span> Supporting Information</a></h1>
-<p>HIER NOCH EINE INHALTSANGABE</p>
-<p class=InfoBlue>[The supporting information makes the <b>Software
-Requirements Specification</b> easier to use. 
-It includes:</p>
 
-<p class=InfoBlue>•           Table of
-Contents</p>
-
-<p class=InfoBlue>•          Index</p>
-
-<p class=InfoBlue>•          Appendices </p>
-
-<p class=InfoBlue> These may include
-use-case storyboards or user-interface prototypes. When appendices are
-included, the <b>Software Requirements Specification</b> should explicitly
-state whether or not the appendices are to be considered part of the
-requirements.]</p>
+<p>tbd</p>
 
 </div>
 
