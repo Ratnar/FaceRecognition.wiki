@@ -451,25 +451,11 @@ Specification </p>
 <h2><a name="1.1 Purpose">1.1<span style='font:7.0pt "Times New Roman"'></span> Purpose</a></h2>
 
 This document is a specification of the requirements of the SAPACA - FaceRecognition application. The document 
-contains the functions and content of the application.
+contains the functions and content of the application. It's an application which can be used to detect and to recognize faces from an image or video source. Characteristics like usability, reliability and performance are specified in this document.
 
 <h2><a name="1.2 Scope">1.2<span style='font:7.0pt "Times New Roman"'></span> Scope</a></h2>
 
-<p></p>
-<span style="font-weight: 400;">Our Vision is to create an application (SAPACA - Face Recognition) which is capable of identifying a person from a digital image or video by comparing the image or video with a facial database. It also will also be possible to train the face recognition process by extending the facial database.</span>
-
-<span style="font-weight: 400;">Face Recognition involves two stages:</span>
-<ol>
-  <li><span style="font-weight: 400;"><strong>Face Detection:</strong> An image or video is searched to find any face.</span></li>
-	<li><strong>Face Recognition:</strong> The detected faces are compared to a database of known faces and decide which person are shown on the image or video.</li>
-</ol>
-<span style="font-weight: 400;">The application will be accessible through a RESTful Web site which provides additional information to a person and therefore uses the Spring Web model-view-controller (MVC) framework. For example it can directly generate XML, JSON and many other types of content and allows the use of validation support with simple Spring annotations. Additional information are:</span>
-<ul>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">(If face is recognized successfully) Name, age, nationality </span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">When was the first time the person got recognized?</span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">How many times has the person been recognized?</span></li>
-	<li style="font-weight: 400;"><span style="font-weight: 400;">Show all images of the person</span></li>
-</ul>
+<p>SAPACA - FaceRecognition is an application which can be used to detect and recognize faces from an image or video source. To use the application it is required to use the website.</p>
 
 <h2><a name="1.3 Definitions, Acronyms and Abbreviations">1.3<span style='font:7.0pt "Times New Roman"'>
 </span> Definitions, Acronyms and Abbreviations</a></h2>
@@ -486,18 +472,34 @@ contains the functions and content of the application.
   Eigenschaften of the application such as functionality, operability, reliability and performance.
 </p>
 
-
-
 <h1><a name="2. Overall Description">2.<span style='font:7.0pt "Times New Roman"'></span> Overall Description</a></h1>
 <p>The functions of the application are accessible through a website. Three main functions of the application are:
 Detect Faces from a image or video source, save the image of the detected faces in/to/bla database, label images?
 </p>
 
-<h2><a name="2.1 Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Model Survey</a></h2>
+<h2><a name="2.1 Our Vision">2.1<span style='font:7.0pt "Times New Roman"'></span> Our Vision
+</a></h2>
+<span style="font-weight: 400;">Our Vision is to create an application (SAPACA - Face Recognition) which is capable of identifying a person from a digital image or video by comparing the image or video with a facial database. It also will also be possible to train the face recognition process by extending the facial database.</span>
+
+<span style="font-weight: 400;">Face Recognition involves two stages:</span>
+<ol>
+  <li><span style="font-weight: 400;"><strong>Face Detection:</strong> An image or video is searched to find any face.</span></li>
+	<li><strong>Face Recognition:</strong> The detected faces are compared to a database of known faces and decide which person are shown on the image or video.</li>
+</ol>
+<span style="font-weight: 400;">The application will be accessible through a RESTful Web site which provides additional information to a person and therefore uses the Spring Web model-view-controller (MVC) framework. For example it can directly generate XML, JSON and many other types of content and allows the use of validation support with simple Spring annotations. Additional information are:</span>
+<ul>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">(If face is recognized successfully) Name, age, nationality </span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">When was the first time the person got recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">How many times has the person been recognized?</span></li>
+	<li style="font-weight: 400;"><span style="font-weight: 400;">Show all images of the person</span></li>
+</ul>
+
+
+<h2><a name="2.2 Use-Case Model Survey">2.1<span style='font:7.0pt "Times New Roman"'></span> Use-Case Model Survey</a></h2>
 
 ![software specifications from sapaca](https://sapacablog.files.wordpress.com/2015/10/software-specifications-sapaca-2.jpg)
 
-<h2><a name="2.2 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
+<h2><a name="2.3 Assumptions and Dependencies">2.2<span style='font:7.0pt "Times New Roman"'></span> Assumptions and Dependencies</a></h2>
 
 <ul>
 	<li style="font-weight:400;"><span style="font-weight:400;">OpenCV (JavaCV)</span></li>
@@ -508,10 +510,10 @@ Detect Faces from a image or video source, save the image of the detected faces 
         <p>Some more details and information</p>
 </ul>
 
-<h2><a name="2.3 Constraints">2.2<span style='font:7.0pt "Times New Roman"'></span> Constraints</a></h2>
+<h2><a name="2.4 Constraints">2.2<span style='font:7.0pt "Times New Roman"'></span> Constraints</a></h2>
 <p>The application requires a stable internet connection and a browser (Google Chrome).</p>
 
-<h2><a name="2.4 Requirement subsets">2.2<span style='font:7.0pt "Times New Roman"'></span> Requirement subsets</a></h2>
+<h2><a name="2.5 Requirement subsets">2.2<span style='font:7.0pt "Times New Roman"'></span> Requirement subsets</a></h2>
 <p>Tbd</p>
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
