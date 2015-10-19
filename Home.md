@@ -508,6 +508,11 @@ Detect Faces from a image or video source, save the image of the detected faces 
         <p>Some more details and information</p>
 </ul>
 
+<h2><a name="2.3 Constraints">2.2<span style='font:7.0pt "Times New Roman"'></span> Constraints</a></h2>
+<p>The application requires a stable internet connection and a browser (Google Chrome).</p>
+
+<h2><a name="2.4 Requirement subsets">2.2<span style='font:7.0pt "Times New Roman"'></span> Requirement subsets</a></h2>
+<p>Tbd</p>
 <h1><a name="3. Specific Requirements">3.<span style='font:7.0pt "Times New Roman"'></span> Specific Requirements</a> </h1>
 
 <p>The functions of the app will be accessible through a website. To use the functions it is required to use a computer with an internet browser (recommended: Mozilla Firefox,
@@ -564,6 +569,24 @@ Detect Faces from a image or video source, save the image of the detected faces 
     <li>Modern browser (recommended i.e. Mozilla Firefox, Internet Explorer)</li>
     <p></p>
 </ul>
+
+<h2><a name="3.3 Usability">3.2<span style='font:7.0pt "Times New Roman"'></span> Usability</a></h2>
+<p></p>
+
+<h2><a name="3.4 Reliability">3.2<span style='font:7.0pt "Times New Roman"'></span> Reliability</a></h2>
+<p>tbd</p>
+
+<h2><a name="3.5 Performance">3.2<span style='font:7.0pt "Times New Roman"'></span> Performance</a></h2>
+<p>tbd</p>
+
+<h2><a name="3.6 Supportability">3.2<span style='font:7.0pt "Times New Roman"'></span> Supportability</a></h2>
+<p>tbd</p>
+
+<h2><a name="3.7 Design Constraints">3.2<span style='font:7.0pt "Times New Roman"'></span> Design Constraints</a></h2>
+<p>tbd</p>
+
+<h2><a name="3.8 Interface">3.2<span style='font:7.0pt "Times New Roman"'></span> Interface</a></h2>
+<p>tbd</p>
 
 <h1><a name="4. Supporting Information">4.<span style='font:7.0pt "Times New Roman"'></span> Supporting Information</a></h1>
 
